@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="/stylesheets/style.css">
+    <title>
+        <%= title %>
+    </title>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" defer></script>
+
+
+</head>
+
+<body>
+    <!-- navbar -->
+    <%- include('partials/navbar.ejs') %>
+
+        <section class="container-fluid d-flex align-items-center justify-content-center custom-master">
+            <!-- Adicionamos d-flex, justify e align na div interna -->
+            <div
+                class="custom-login text-white w-50 rounded-2 px-5 py-4 d-flex flex-column align-items-start gap-2 border border-1">
+                <h1 class="align-self-center pb-2">LOGIN</h1>
+                <form action="/login" method="post" class="d-flex flex-column fs-5 w-100">
+                    <div>
+                        <label for="nickhame" class="form-label">Nickname:</label><br>
+                        <input type="text" id="nickhame" class="form-control" placeholder="Digite seu Nickname"><br>
+                    </div>
+                    <div>
+                        <label for="password" class="form-label">Password</label><br>
+                        <input type="password" id="password" class="form-control" placeholder="Digite sua Senha">
+                    </div>
+                    <button type="submit" class="custom-login-btn m-5 p-2 rounded-4 bg-white">Enviar</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- footer -->
+        <%- include('partials/footer.ejs') %>
+</body>
