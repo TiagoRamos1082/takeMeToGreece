@@ -6,16 +6,18 @@
 }
 
 
+ 
 .custom-master {
-  height: 700px;
+  height: 1000px;
   background-image: url("/images/Greece.jpg");
   background-size: cover;
   /* Faz a imagem preencher todo o container sem distorcer */
   background-position: center;
   background-repeat: no-repeat;
   background-attachment: local;
-
 }
+
+
 
 @media (min-width: 1800px) {
 
