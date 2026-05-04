@@ -1,0 +1,23 @@
+<nav class="navbar navbar-expand-lg custom-nav" data-bs-dark>
+		<div class="container-fluid d-flex justify-content-beetwen">
+			<!-- logo -->
+			<a class="navbar-brand" href="#">
+				<%= title %>>
+			</a>
+
+			<!-- botao para dispositivos móveis -->
+			<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+				aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+				<span class="navbar-toggler-icon"></span>
+			</button>
+
+			<!-- opcoes da navbar -->
+			<div class="collapse navbar-collapse ms-auto" id="navbarNavAltMarkup">
+				<div class="navbar-nav">
+					<a class="nav-link <%= page === 'inicio' ? 'active' : '' %>" 	href="/">Início</a>
+					<a class="nav-link <%= page === 'sobre' ? 'active' : '' %>" href="/sobre">Sobre</a>
+					<a class="nav-link <%= page === 'login' ? 'active' : '' %>" href="/login">Entrar</a>
+				</div>
+			</div>
+		</div>
+	</nav>
