@@ -1,7 +1,7 @@
 const { DataTypes } = require('sequelize');
 const sequelize = require('../../config/database');
 
-const user = sequelize.define(
+const User = sequelize.define(
     'User',
     {
         id: {
@@ -30,5 +30,7 @@ const user = sequelize.define(
             allowNull:false
         }
     }
-)
+);
+
+module.exports = User;
 
