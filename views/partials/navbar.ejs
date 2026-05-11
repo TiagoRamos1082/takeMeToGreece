@@ -16,7 +16,7 @@
 				<div class="navbar-nav">
 					<a class="nav-link <%= page === 'inicio' ? 'active' : '' %>" 	href="/">Início</a>
 					<a class="nav-link <%= page === 'sobre' ? 'active' : '' %>" href="/sobre">Sobre</a>
-					<a class="nav-link <%= page === 'login' ? 'active' : '' %>" href="/login">Entrar</a>
+					<a class="nav-link <%= (page === 'login' || page === 'register' ) ? 'active' : '' %>" href="/login">Entrar</a>
 				</div>
 			</div>
 		</div>
