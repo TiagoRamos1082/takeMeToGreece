@@ -5,6 +5,23 @@
 
 }
 
+/* Altera o fundo e a cor do texto do preenchimento automático */
+input:-webkit-autofill,
+input:-webkit-autofill:hover, 
+input:-webkit-autofill:focus, 
+input:-webkit-autofill:active {
+    /* Isso remove a cor de fundo padrão e aplica a sua */
+    -webkit-box-shadow: none;
+    
+    /* Isso muda a cor do texto */
+    -webkit-text-fill-color: white ; /* Use o seu tom de azul aqui */
+}
+
+/* Opcional: Garante que a transição de cor não seja brusca */
+input:-webkit-autofill {
+    transition: background-color 5000s ease-in-out 0s;
+}
+
 
 
 .custom-master {
@@ -45,8 +62,14 @@
   }
 }
 
-
-
+.flash-message {
+  &.error {
+    background-color: #E63946;
+  }
+  &.success {
+    background-color: #52B788;
+  }
+}
 
 
 @media (min-width: 1800px) {
