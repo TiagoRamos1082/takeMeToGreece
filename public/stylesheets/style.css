@@ -29,14 +29,14 @@ input:-webkit-autofill {
   background-image: url("/images/Greece.jpg");
   background-size: cover;
   /* Faz a imagem preencher todo o container sem distorcer */
-  background-position: center;
+  background-position: 50% 10%;
   background-repeat: no-repeat;
-  background-attachment: local;
 }
 
 .custom-login {
   background-color: #2b283665;
   backdrop-filter: blur(4px);
+  
 
   & input {
     color: white;

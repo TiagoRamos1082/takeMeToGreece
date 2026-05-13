@@ -30,6 +30,11 @@ app.use(function (req, res, next) {
   res.locals.messages = req.flash();
   next();
 });
+app.use((req, res, next) => {
+  res.locals.user = req.session.user || null;
+  next();
+});
+
 app.use(cookieParser());
 app.use(express.static(path.join(__dirname, 'public')));
 

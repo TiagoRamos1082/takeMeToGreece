@@ -42,5 +42,46 @@ exports.register = async function(req, res) {
         res.redirect('/register');
     }
 
+};
+
+exports.login = async function(req, res) {
+
+    const { login, password } = req.body;
+    const { Op } =require('sequelize');
+
+    try {
+        // buscar usuario pelo email ou nickname
+        const user = await User.findOne({
+            where: {
+                [Op.or]: [{email: login}, {nickname: login}]
+            }
+        });
+
+        // verificar se usuario existe e senha bate com a salva
+        if(!user || !(await bcrypt.compare(password, user.password))) {
+            req.flash('error', 'Email/Nickname ou senha incorretos');
+            return res.redirect('/login');
+        }
+
+        // criar sessao do usuario
+        req.session.user = {
+            id: user.id,
+            nickname: user.nickname,
+            email: user.email
+        };
+
+        res.redirect('/');
+
+    } catch(error) {
+        console.error(error);
+        req.flash('error', 'Erro!');
+        res.redirect('/login');
+    }
+};
+
+exports.logout = function(req, res) {
+    req.session.destroy(() => {
+        res.redirect('/');
+    });
 }
 
