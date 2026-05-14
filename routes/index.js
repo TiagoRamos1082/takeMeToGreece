@@ -9,7 +9,7 @@ router.get('/', function(req, res, next) {
 });
 
 router.get('/sobre', authMiddle, function(req, res) {
-  res.render('sobre', { title: 'SiteT1', page: 'sobre'});
+  res.render('sobre', { title: 'Site T1!', page: 'sobre'});
 });
 
 router.get('/login', function(req, res, next){
