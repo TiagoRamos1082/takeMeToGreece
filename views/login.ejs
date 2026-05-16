@@ -21,43 +21,46 @@
     <%- include('partials/navbar.ejs') %>
         <section class="container-fluid d-flex align-items-center justify-content-center flex-column custom-master">
             <!-- Adicionamos d-flex, justify e align na div interna -->
-            <% if(messages.success && messages.success.length>0) { %>
-                <div
-                    class="flash-message success align-self-center border border-1 w-50 p-2 mb-2 text-white rounded-2 d-flex align-items-center justify-content-between fs-5">
-                    <p class="mb-0">
-                        <%= messages.success %>
-                    </p>
-                    <i class="bi bi-exclamation-diamond-fill d-flex"></i>
-                </div>
-            <% } %>
-            <% if(messages.error && messages.error.length>0) { %>
-                <div
-                    class="flash-message error align-self-center border border-1 w-50 p-2 mb-2 text-white rounded-2 d-flex align-items-center justify-content-between fs-5">
-                    <p class="mb-0">
-                        <%= messages.error %>
-                    </p>
-                    <i class="bi bi-exclamation-diamond-fill d-flex"></i>
-                </div>
-            <% } %>
-                    <div
-                        class="custom-login text-white w-50 rounded-2 px-5 py-4 d-flex flex-column align-items-start gap-2 border border-1">
-                        <h1 class="align-self-center pb-2">LOGIN</h1>
-                        <form action="/login" method="post" class="d-flex flex-column fs-5 w-100">
-                            <div>
-                                <label for="login" class="form-label">Nickname/Email:</label><br>
-                                <input type="text" name="login" id="login" class="form-control"
-                                    placeholder="Digite seu Nickname:" required><br>
-                            </div>
-                            <div>
-                                <label for="password" class="form-label">Senha</label><br>
-                                <input type="password" name="password" id="password" class="form-control" placeholder="Digite sua Senha"
-                                    required>
-                            </div>
-                            <span class="fs-6 mt-4">Não possui Cadastro? <a href="/register" class="text-white">Se
-                                    Cadastrar</a></span>
-                            <button type="submit" class="custom-login-btn m-5 p-2 rounded-4 bg-white">Enviar</button>
-                        </form>
-                    </div>
+             <div class="col-12 col-lg-6">
+
+                 <% if(messages.success && messages.success.length>0) { %>
+                     <div
+                         class="flash-message success align-self-center border border-1  p-2 mb-2 text-white rounded-2 d-flex align-items-center justify-content-between fs-5">
+                         <p class="mb-0">
+                             <%= messages.success %>
+                         </p>
+                         <i class="bi bi-exclamation-diamond-fill d-flex"></i>
+                     </div>
+                 <% } %>
+                 <% if(messages.error && messages.error.length>0) { %>
+                     <div
+                         class="flash-message error align-self-center border border-1  p-2 mb-2 text-white rounded-2 d-flex align-items-center justify-content-between fs-5">
+                         <p class="mb-0">
+                             <%= messages.error %>
+                         </p>
+                         <i class="bi bi-exclamation-diamond-fill d-flex"></i>
+                     </div>
+                 <% } %>
+                 <div
+                     class="custom-login text-white rounded-2 px-5 py-4 d-flex flex-column align-items-start gap-2 border border-1">
+                     <h1 class="align-self-center pb-2">LOGIN</h1>
+                     <form action="/login" method="post" class="d-flex flex-column fs-5 w-100">
+                         <div>
+                             <label for="login" class="form-label">Nickname/Email:</label><br>
+                             <input type="text" name="login" id="login" class="form-control"
+                                 placeholder="Digite seu Nickname:" required><br>
+                         </div>
+                         <div>
+                             <label for="password" class="form-label">Senha</label><br>
+                             <input type="password" name="password" id="password" class="form-control" placeholder="Digite sua Senha"
+                                 required>
+                         </div>
+                         <span class="fs-6 mt-4">Não possui Cadastro? <a href="/register" class="text-white">Se
+                                 Cadastrar</a></span>
+                         <button type="submit" class="custom-login-btn m-5 p-2 rounded-4 bg-white">Enviar</button>
+                     </form>
+                 </div>
+             </div>
         </section>
 
         <!-- footer -->
