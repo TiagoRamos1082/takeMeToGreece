@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="/stylesheets/style.css">
+    <title>
+        <%= title %>
+    </title>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" defer></script>
+
+
+</head>
+
+<body>
+    <%- include('partials/navbar.ejs') %>
+        <section class="container-fluid custom-about d-flex align-items-start">
+
+            <div class="d-flex flex-column align-items-start" w-15 style="margin: 100px 60px; width: 450px;">
+             
+                <h1 class="display-1" style="line-height: 0.5;">GREECE</h1>
+              
+                <div class="ps-3 pt-2 d-flex flex-column justify-content-start w-100 gap-1">
+                    
+                    <h5>/ˈɡɾɛ.sjɐ/</h5> 
+                    <h6 class="fs-5">Greece palavra do latim (Graecia), baseado em termos antigos Graikós (Γραικός)</h6>
+
+                </div>
+            </div>
+        </section>
+        <section
+            class="container-fluid d-flex flex-column align-items-center justify-content-center text-center custom-section-frase gap-2">
+            
+            <h2 class="m-0">“A Grécia é uma terra pobre, mas a coragem e a sabedoria são suas companheiras permanentes, cultivadas por mentes brilhantes.”</h2>
+            <h5 style="margin-left: -0.7em;">- From Heródoto</h5>
+       
+        </section>
+        <section class="container-fluid overflow-hidden">
+
+            <div class="row px-5 g-5 mb-5">
+
+                <!-- ESQUERDA -->
+                <div class="col-12 col-lg-5 order-2 order-lg-1">
+
+                    <img src="./images/island1.jpg" class="img-fluid w-100 island-small" alt="island1">
+
+                    <div class="pt-3">
+                        <h3 class="fs-1">SANTORINI</h3>
+
+                        <p class="fs-5">
+                            Santorini é o encontro perfeito entre o azul do Mar Egeu,
+                            casinhas brancas e o pôr do sol mais famoso do mundo.
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- DIREITA -->
+                <div class="col-12 col-lg-7 order-1 order-lg-2">
+
+                    <div class="d-flex justify-content-end mb-3">
+                        <h1 class="display-1 text-end">
+                            The Islands
+                        </h1>
+                    </div>
+
+                    <img src="./images/island2.jpg" class="img-fluid w-100 island-medium" style="object-position: 30%;" alt="island2">
+
+                    <div class="pt-3">
+                        <h3 class="fs-1">NAVAGIO BEACH</h3>
+
+                        <p class="fs-5">
+                            Navagio Beach é o cenário onde a imponência das falésias
+                            encontra o azul vibrante do Mar Jônico.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+        <%- include('partials/footer.ejs') %>
+</body>
+
+</html>

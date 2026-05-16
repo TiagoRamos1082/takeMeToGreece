@@ -7,19 +7,20 @@
 
 /* Altera o fundo e a cor do texto do preenchimento automático */
 input:-webkit-autofill,
-input:-webkit-autofill:hover, 
-input:-webkit-autofill:focus, 
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
 input:-webkit-autofill:active {
-    /* Isso remove a cor de fundo padrão e aplica a sua */
-    -webkit-box-shadow: none;
-    
-    /* Isso muda a cor do texto */
-    -webkit-text-fill-color: white ; /* Use o seu tom de azul aqui */
+  /* Isso remove a cor de fundo padrão e aplica a sua */
+  -webkit-box-shadow: none;
+
+  /* Isso muda a cor do texto */
+  -webkit-text-fill-color: white;
+  /* Use o seu tom de azul aqui */
 }
 
 /* Opcional: Garante que a transição de cor não seja brusca */
 input:-webkit-autofill {
-    transition: background-color 5000s ease-in-out 0s;
+  transition: background-color 5000s ease-in-out 0s;
 }
 
 
@@ -33,10 +34,34 @@ input:-webkit-autofill {
   background-repeat: no-repeat;
 }
 
+.custom-about {
+  height: 700px;
+  background-image: url("/images/Constantin_about.png");
+  background-size: cover;
+  /* Faz a imagem preencher todo o container sem distorcer */
+  background-position: 40% 40%;
+  background-repeat: no-repeat;
+}
+
+.custom-section-frase {
+  height: 600px;
+  padding: 0px 15%;
+}
+
+.island-small {
+  height: 550px;
+  object-fit: cover;
+}
+
+.island-medium {
+  height: 700px;
+  object-fit: cover;
+}
+
 .custom-login {
   background-color: #2b283665;
   backdrop-filter: blur(4px);
-  
+
 
   & input {
     color: white;
@@ -66,6 +91,7 @@ input:-webkit-autofill {
   &.error {
     background-color: #E63946;
   }
+
   &.success {
     background-color: #52B788;
   }
